@@ -1,8 +1,13 @@
 export function useAuth() {
-  const { $authClient } = useNuxtApp();
-  const session = $authClient.useSession();
+  const nuxtApp = useNuxtApp();
+  const $authClient = nuxtApp.$authClient as ReturnType<
+    typeof import("better-auth/vue").createAuthClient
+  > | undefined;
+
+  const session = $authClient?.useSession() ?? ref(null);
 
   async function signInWithGoogle() {
+    if (!$authClient) return;
     await $authClient.signIn.social({
       provider: "google",
       callbackURL: "/dashboard",
@@ -10,6 +15,7 @@ export function useAuth() {
   }
 
   async function signOut() {
+    if (!$authClient) return;
     await $authClient.signOut();
     await navigateTo("/");
   }
