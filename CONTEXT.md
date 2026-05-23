@@ -1,4 +1,4 @@
-# saas-starter — CONTEXT.md
+# quizei — CONTEXT.md
 
 ## Project Vocabulary
 
@@ -8,7 +8,7 @@
 - **BUCKET** — Cloudflare R2 bucket. Worker'a bağlı; kullanıcı dosya upload'ları için.
 - **Better Auth** — Auth kütüphanesi. Server instance `apps/api/src/auth.ts`. Client `apps/web/app/plugins/auth-client.ts`.
 - **session middleware** — `apps/api/src/middleware/session.ts`. Mevcut user/session'ı Hono context'e inject eder.
-- **shared** — `packages/shared`. API ve web arasında paylaşılan TypeScript tipleri. Her zaman `@saas/shared`'dan import et.
+- **shared** — `packages/shared`. API ve web arasında paylaşılan TypeScript tipleri. Her zaman `@quizei/shared`'dan import et.
 
 ## Environment Variables
 
@@ -33,4 +33,4 @@
 - Magic number yok — named constant kullan
 
 ## Skills Workflow
-`/sc:brainstorm` → `/grill-me` → `/sc:design` → `/to-prd` → `/to-issues` → `/tdd` → `/zoom-out` → PR
+`/brainstorm` → `/grill-me` → `/to-prd` → `/to-issues` → `/tdd` → `/zoom-out` → PR

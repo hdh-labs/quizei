@@ -10,14 +10,15 @@
   },
   "dependencies": {
     "@nuxt/ui": "^3.0.0",
-    "@saas/shared": "workspace:*",
+    "@quizei/shared": "workspace:*",
     "better-auth": "^1.6.0",
     "nuxt": "^4.0.0"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20260401.0",
     "nitro-cloudflare-dev": "^0.1.0",
-    "wrangler": "^4.0.0",
-    "typescript": "^5.8.0"
+    "typescript": "^5.8.0",
+    "vue-tsc": "^3.3.1",
+    "wrangler": "^4.0.0"
   }
 }
