@@ -1,5 +1,5 @@
 {
-  "name": "@saas/shared",
+  "name": "@quizei/shared",
   "version": "0.0.1",
   "private": true,
   "type": "module",
