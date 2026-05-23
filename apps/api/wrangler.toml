@@ -1,0 +1,35 @@
+name = "saas-api"
+main = "src/index.ts"
+compatibility_date = "2026-05-23"
+compatibility_flags = ["nodejs_compat_v2"]
+
+[vars]
+ENVIRONMENT = "development"
+CORS_ORIGIN = "http://localhost:3000"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "saas-db"
+database_id = "REPLACE_WITH_YOUR_D1_ID"
+migrations_dir = "drizzle"
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "saas-uploads-dev"
+
+[env.production]
+name = "saas-api-prod"
+
+[env.production.vars]
+ENVIRONMENT = "production"
+CORS_ORIGIN = "https://saas-web.pages.dev"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "saas-db-prod"
+database_id = "REPLACE_WITH_PROD_D1_ID"
+migrations_dir = "drizzle"
+
+[[env.production.r2_buckets]]
+binding = "BUCKET"
+bucket_name = "saas-uploads-prod"

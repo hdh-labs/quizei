@@ -1,0 +1,10 @@
+name = "saas-web"
+compatibility_date = "2026-05-23"
+compatibility_flags = ["nodejs_compat_v2"]
+pages_build_output_dir = ".output/public"
+
+[vars]
+NUXT_PUBLIC_API_URL = "http://localhost:8787"
+
+[env.production.vars]
+NUXT_PUBLIC_API_URL = "https://saas-api-prod.YOUR_SUBDOMAIN.workers.dev"

@@ -1,0 +1,23 @@
+{
+  "name": "web",
+  "private": true,
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "typecheck": "nuxt typecheck",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@nuxt/ui": "^3.0.0",
+    "@saas/shared": "workspace:*",
+    "better-auth": "^1.6.0",
+    "nuxt": "^4.0.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260401.0",
+    "nitro-cloudflare-dev": "^0.1.0",
+    "wrangler": "^4.0.0",
+    "typescript": "^5.8.0"
+  }
+}

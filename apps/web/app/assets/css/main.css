@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+:root {
+  --color-background: 18 18 30;
+  --color-surface: 26 26 46;
+  --color-accent: 74 222 128;
+}

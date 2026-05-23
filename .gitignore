@@ -1,0 +1,10 @@
+node_modules/
+.turbo/
+dist/
+.output/
+.nuxt/
+.wrangler/
+*.local
+.env
+.env.*
+!.env.example
