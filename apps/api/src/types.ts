@@ -17,7 +17,7 @@ export type AuthUser = {
   id: string;
   email: string;
   name: string;
-  image: string | null;
+  image?: string | null;
 };
 
 export type AuthSession = {

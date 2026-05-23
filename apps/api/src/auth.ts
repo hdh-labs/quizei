@@ -31,5 +31,24 @@ export function createAuth(env: Bindings) {
       },
     },
     trustedOrigins: [env.CORS_ORIGIN],
+    databaseHooks: {
+      user: {
+        create: {
+          after: async (user) => {
+            const now = new Date();
+            await db
+              .insert(schema.userProfile)
+              .values({
+                userId: user.id,
+                role: "user",
+                xp: 0,
+                createdAt: now,
+                updatedAt: now,
+              })
+              .run();
+          },
+        },
+      },
+    },
   });
 }
