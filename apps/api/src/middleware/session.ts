@@ -7,6 +7,10 @@ export function createSessionMiddleware(): MiddlewareHandler<{
   Variables: Variables;
 }> {
   return async (c, next) => {
+    if (c.req.path.startsWith("/api/auth")) {
+      await next();
+      return;
+    }
     const auth = createAuth(c.env);
     const result = await auth.api.getSession({ headers: c.req.raw.headers });
     const u = result?.user;
